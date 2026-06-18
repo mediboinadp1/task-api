@@ -1,0 +1,14 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules/
+cdk.out/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+dashboard/node_modules/
+dashboard/dist/
