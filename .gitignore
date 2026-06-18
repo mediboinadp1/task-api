@@ -1,6 +1,9 @@
 *.js
 !jest.config.js
+!dashboard/postcss.config.js
+!dashboard/tailwind.config.js
 *.d.ts
+!dashboard/src/vite-env.d.ts
 node_modules/
 cdk.out/
 dist/
@@ -12,3 +15,4 @@ coverage/
 .DS_Store
 dashboard/node_modules/
 dashboard/dist/
+dashboard/tsconfig.tsbuildinfo
